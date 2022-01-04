@@ -1,4 +1,4 @@
-# 홈
+# [홈](https://github.com/grolarkim/Instagram_clonecoding_team8/wiki)
 
 ### 프로젝트 계획
 
