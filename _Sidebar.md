@@ -4,7 +4,7 @@
 
 ## [기본 페이지](https://github.com/grolarkim/Instagram_clonecoding_team8/wiki/%EA%B8%B0%EB%B3%B8%ED%8E%98%EC%9D%B4%EC%A7%80)
 
-## 게시물 생성 페이지
+## [게시물 생성 페이지](https://github.com/grolarkim/Instagram_clonecoding_team8/wiki/%EA%B2%8C%EC%8B%9C%EB%AC%BC-%EC%83%9D%EC%84%B1-%EC%B0%BD)
 
 ## 게시물 업데이트 페이지
 
