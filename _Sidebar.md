@@ -11,6 +11,6 @@
  - [로그인 페이지](https://github.com/grolarkim/Instagram_clonecoding_team8/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EC%B0%BD)
  - [회원가입 페이지](https://github.com/grolarkim/Instagram_clonecoding_team8/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85%EC%B0%BD)
 
-###  [백엔드](https://github.com/grolarkim/Instagram_clonecoding_team8/wiki/%EB%B0%B1%EC%97%94%EB%93%9C)
+### [백엔드](https://github.com/grolarkim/Instagram_clonecoding_team8/wiki/%EB%B0%B1%EC%97%94%EB%93%9C)
 
-### 회고
+### [회고](https://github.com/grolarkim/Instagram_clonecoding_team8/wiki/%ED%9A%8C%EA%B3%A0)
